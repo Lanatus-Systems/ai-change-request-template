@@ -42,11 +42,11 @@ engineer instead. Nobody, and no AI, ships on their own.
 ## A filled-in request
 
 ```
-Where: Pricing page → the green button under the Pro plan
-Now:   "Get started"
-Want:  "Book a call", linking to our booking page
-Keep:  Same color, size and position. Don't change the Starter button.
-Check: The Pro button says "Book a call" on desktop and on a phone-width screen.
+Where: Membership page → the green button under the Annual plan
+Now:   "Join now"
+Want:  "Book a tour", linking to our booking page
+Keep:  Same color, size and position. Don't change the Monthly button.
+Check: The Annual button says "Book a tour" on desktop and on a phone-width screen.
 ```
 
 More filled-in examples, against a small runnable app, are in the
@@ -65,9 +65,9 @@ template and branch protection come in.
 
 The five-line template works as a Butterneck chat message or in the description
 of a Jira ticket. The policy's section on `.env` files applies too: on
-Butterneck, `.env` files are on an ignore list the agent is told to stay out of.
-That is an instruction, not a hard block, so keep production secrets out of the
-project the agent works on. See [Security](https://www.butterneck.com/security).
+Butterneck, files named `.env` are on an ignore list the agent is told to stay
+out of. That is an instruction, not a hard block, so connect a development
+computer that has no production secrets. See [Security](https://www.butterneck.com/security).
 
 The longer write-ups behind this kit:
 

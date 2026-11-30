@@ -8,8 +8,14 @@ part of that into a setting. These steps use GitHub's
 ## Suggested rules for the default branch
 
 1. **Require a pull request before merging.** No direct pushes to `main`.
-2. **Require approvals: 1.** Raise it to 2 for the "Two developers" areas by
-   giving those paths their own code owners (see below).
+2. **Require approvals: 1.** This number applies to every path on the branch.
+   Giving a path its own code owners does not raise the approval count to 2:
+   with **Require review from Code Owners** on, an approval from any one
+   matching owner satisfies the code-owner requirement
+   ([GitHub docs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#code-owners-and-branch-protection)).
+   For the policy's "Two developers" areas, keep the two-developer review as a
+   process rule, or raise this branch's required approvals to 2 if you want
+   GitHub to enforce two approvals on every path, including copy changes.
 3. **Require review from Code Owners.** With the example
    [`.github/CODEOWNERS`](../.github/CODEOWNERS), changes under auth, billing,
    API, data, migrations, infrastructure and `.github/` need a named owner.

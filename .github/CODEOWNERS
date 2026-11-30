@@ -16,7 +16,9 @@
 /infra/                   @your-org/platform-owners
 *.env*                    @your-org/platform-owners
 
-# Legal and compliance copy: the content owner signs off too.
+# Legal and compliance copy: list the developer team and the content owners.
+# GitHub requires approval from any one listed owner, not both, so still
+# collect the content owner's sign-off as a process step (see POLICY.md).
 /src/content/legal/       @your-org/app-developers @your-org/legal-content
 
 # The policy itself belongs to the engineering lead.

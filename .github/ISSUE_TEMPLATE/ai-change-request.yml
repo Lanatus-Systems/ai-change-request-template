@@ -14,7 +14,7 @@ body:
     attributes:
       label: Where
       description: The page, then the element by its visible text.
-      placeholder: Pricing page → the green button under the Pro plan
+      placeholder: Membership page → the green button under the Annual plan
     validations:
       required: true
   - type: textarea
@@ -22,7 +22,7 @@ body:
     attributes:
       label: Now
       description: What it says or does today. Quote the exact text from the screen.
-      placeholder: '"Get started"'
+      placeholder: '"Join now"'
     validations:
       required: true
   - type: textarea
@@ -30,7 +30,7 @@ body:
     attributes:
       label: Want
       description: The exact new text or behavior. Write the words you want, not adjectives.
-      placeholder: '"Book a call", linking to our booking page'
+      placeholder: '"Book a tour", linking to our booking page'
     validations:
       required: true
   - type: textarea
@@ -38,7 +38,7 @@ body:
     attributes:
       label: Keep
       description: What must not change.
-      placeholder: Same color, size and position. Don't change the Starter button.
+      placeholder: Same color, size and position. Don't change the Monthly button.
     validations:
       required: true
   - type: textarea
@@ -46,7 +46,7 @@ body:
     attributes:
       label: Check
       description: How you will know it's right when you look at the preview.
-      placeholder: The Pro button says "Book a call" on desktop and on a phone-width screen.
+      placeholder: The Annual button says "Book a tour" on desktop and on a phone-width screen.
     validations:
       required: true
   - type: dropdown

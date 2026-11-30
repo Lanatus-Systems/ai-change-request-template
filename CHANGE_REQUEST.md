@@ -14,17 +14,17 @@ Check: [how you'll know it's right]
 ## A filled-in example
 
 ```
-Where: Pricing page → the green button under the Pro plan
-Now:   "Get started"
-Want:  "Book a call", linking to our booking page
-Keep:  Same color, size and position. Don't change the Starter button.
-Check: The Pro button says "Book a call" on desktop and on a phone-width screen.
+Where: Membership page → the green button under the Annual plan
+Now:   "Join now"
+Want:  "Book a tour", linking to our booking page
+Keep:  Same color, size and position. Don't change the Monthly button.
+Check: The Annual button says "Book a tour" on desktop and on a phone-width screen.
 ```
 
 ## What each line is for
 
 - **Where** names one screen and one element, by what you can see on it.
-  "The green Book a call button under the Pro plan" beats "the second button".
+  "The green Book a tour button under the Annual plan" beats "the second button".
 - **Now** quotes the current text exactly. Code search finds an exact string;
   it doesn't find "the bit about delivery".
 - **Want** gives the exact words or behavior. Replace adjectives with examples:
