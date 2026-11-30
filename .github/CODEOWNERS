@@ -1,0 +1,23 @@
+# Example CODEOWNERS for an app that takes AI change requests.
+# Replace the team names with your own. The last matching pattern wins.
+# Pair this with branch protection that requires code owner review
+# (see docs/branch-protection.md).
+
+# Default: any developer on the app team can review.
+*                         @your-org/app-developers
+
+# Engineer-first areas from POLICY.md. These always need a named owner.
+/src/auth/                @your-org/auth-owners
+/src/billing/             @your-org/billing-owners
+/src/api/                 @your-org/api-owners
+/db/                      @your-org/data-owners
+/migrations/              @your-org/data-owners
+/.github/                 @your-org/platform-owners
+/infra/                   @your-org/platform-owners
+*.env*                    @your-org/platform-owners
+
+# Legal and compliance copy: the content owner signs off too.
+/src/content/legal/       @your-org/app-developers @your-org/legal-content
+
+# The policy itself belongs to the engineering lead.
+/POLICY.md                @your-org/engineering-lead

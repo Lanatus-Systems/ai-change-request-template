@@ -1,0 +1,80 @@
+name: AI change request
+description: Ask for a small, visible change (copy, labels, messages, small layout or visual fixes) that you can check on a preview.
+title: "[Change request]: "
+labels: ["ai-change-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One change per request. If this touches sign-in, permissions, billing, data, shared APIs,
+        infrastructure, legal copy or a new feature, close this and open a normal ticket for an engineer instead.
+        Never paste secrets, credentials or customer data here.
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The page, then the element by its visible text.
+      placeholder: Pricing page → the green button under the Pro plan
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: Now
+      description: What it says or does today. Quote the exact text from the screen.
+      placeholder: '"Get started"'
+    validations:
+      required: true
+  - type: textarea
+    id: want
+    attributes:
+      label: Want
+      description: The exact new text or behavior. Write the words you want, not adjectives.
+      placeholder: '"Book a call", linking to our booking page'
+    validations:
+      required: true
+  - type: textarea
+    id: keep
+    attributes:
+      label: Keep
+      description: What must not change.
+      placeholder: Same color, size and position. Don't change the Starter button.
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: Check
+      description: How you will know it's right when you look at the preview.
+      placeholder: The Pro button says "Book a call" on desktop and on a phone-width screen.
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: How far does the change go?
+      options:
+        - Only this page
+        - Everywhere this text or element appears
+        - Not sure (the developer will check)
+    validations:
+      required: true
+  - type: checkboxes
+    id: states
+    attributes:
+      label: States to check on the preview
+      options:
+        - label: Empty
+        - label: Error
+        - label: Loading
+        - label: Signed out
+        - label: Phone width
+  - type: checkboxes
+    id: policy
+    attributes:
+      label: Before you submit
+      options:
+        - label: This is one change, and it is on the "ask directly" list in the team's AI change request policy.
+          required: true
+        - label: This request contains no secrets, credentials or customer data.
+          required: true
